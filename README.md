@@ -1,3 +1,5 @@
+![Takanashi Hoshino (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Takanashi Hoshino (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
